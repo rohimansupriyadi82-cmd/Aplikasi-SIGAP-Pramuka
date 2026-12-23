@@ -1,0 +1,24 @@
+:root{--hijau:#0a3f9c;--biru:#14508c;--garis:#d5e2de}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 "Segoe UI",system-ui,sans-serif;background:#f4f8f7;color:#17302a;display:grid;grid-template-columns:220px 1fr;min-height:100vh}
+nav{background:var(--hijau);padding:16px 10px;color:#fff}nav b{display:block;margin:0 8px 14px}
+nav button,nav a{display:block;width:100%;text-align:left;background:none;color:#fff;border:0;padding:9px 10px;border-radius:6px;font:inherit;text-decoration:none;cursor:pointer}
+nav .aktif{background:#fff;color:var(--hijau);font-weight:600}
+main{padding:22px;min-width:0}h1{margin:0 0 14px;color:var(--biru);font-size:1.5rem}h2{font-size:1.1rem}
+section{background:#fff;border:1px solid var(--garis);border-radius:10px;padding:16px;margin-bottom:16px;overflow-x:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.angka strong{display:block;font-size:2rem;color:var(--hijau)}
+label{display:block;font-size:.85rem}input,select,textarea{width:100%;padding:8px;border:1px solid var(--garis);border-radius:6px;font:inherit}
+.btn{background:var(--biru);color:#fff;border:0;border-radius:6px;padding:8px 14px;margin:8px 6px 0 0;cursor:pointer}
+.kecil{padding:3px 8px;margin:0 4px 0 0}.merah{background:#a82c2c}
+table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid var(--garis);padding:7px;text-align:left;vertical-align:top}
+.bar{display:grid;grid-template-columns:110px 1fr 30px;gap:8px;margin:5px 0}.bar i{background:var(--hijau);border-radius:3px}
+#toast{position:fixed;right:16px;bottom:16px;background:#17302a;color:#fff;padding:10px 16px;border-radius:8px;display:none}
+/* Sertifikat: posisi teks dalam persen gambar */
+.sertif{position:relative;max-width:900px;container-type:inline-size}.sertif img{width:100%;display:block}
+.sertif span{position:absolute;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-weight:bold;color:#111;white-space:nowrap}
+.nama{left:30%;top:45.2%;width:47%;height:6%;background:#fee8c9;font-size:3.1cqw}
+.nis{left:38%;top:54%;width:13%;height:3%;font-size:1.6cqw}.kls{left:63%;top:54%;width:11%;height:3%;font-size:1.6cqw}
+.kop{display:none;text-align:center;border-bottom:3px double #000;margin-bottom:12px}.ttd{display:none;margin:30px 0 0 auto;width:230px}
+@media(max-width:700px){body{display:block}nav{display:flex;overflow-x:auto;gap:4px;padding:8px}nav b{display:none}nav button,nav a{white-space:nowrap;width:auto}main{padding:12px}}
+@media print{body{display:block;background:#fff}nav,#toast,.noprint{display:none!important}main{padding:0}section{border:0;padding:0;overflow:visible}.kop,.ttd{display:block}th,td{border:1px solid #000}
+.sertif{max-width:none;width:100%;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
